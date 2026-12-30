@@ -1,0 +1,8 @@
+paper_id,process_family,control_mode,pollutant,initial_conc,catalyst_electrode,is_catalytic,ph,current_density_mA_cm2,catalyst_dose_g_L,dose_status,time_min,removal_pct,metric_type,sec_kWh_m3,reuse_cycle,is_replicate,replicate_group,exact_dup_flag
+Camcioglu2017_PSEP,EC-Al,GMV,Pulp and paper mill wastewater,,6 Al electrodes (60x60x2 mm),0,7.5,6.39,,not_applicable,5.0,40.72,verify_pdf,0.97,1,0,,0
+Camcioglu2017_PSEP,EC-Al,GMV,Pulp and paper mill wastewater,,6 Al electrodes (60x60x2 mm),0,5.25,4.58,,not_applicable,15.0,40.84,verify_pdf,1.52,1,1,R01,0
+Camcioglu2017_PSEP,EC-Al,GMV,Pulp and paper mill wastewater,,6 Al electrodes (60x60x2 mm),0,5.82,6.78,,not_applicable,10.83,42.21,verify_pdf,2.39,1,0,,0
+Camcioglu2017_PSEP,EC-Al,GMV,Pulp and paper mill wastewater,,6 Al electrodes (60x60x2 mm),0,5.25,4.58,,not_applicable,35.0,43.6,verify_pdf,4.38,1,1,R02,0
+Camcioglu2017_PSEP,EC-Fe,GMV,Pulp and paper mill wastewater,,6 Fe electrodes (60x60x2 mm),0,5.25,8.19,,not_applicable,15.0,47.29,verify_pdf,4.89,1,1,R12,0
+Camcioglu2017_PSEP,EC-Al,GMV,Pulp and paper mill wastewater,,6 Al electrodes (60x60x2 mm),0,5.25,8.19,,not_applicable,15.0,50.45,verify_pdf,5.34,1,1,R03,0
+Camcioglu2024_PID,EC,PID,Pulp and paper mill wastewater,,6 Al electrodes (60x60x2 mm),0,6.45,5.56,,not_applicable,45.0,99.8,turbidity,19.53,1,0,,0
