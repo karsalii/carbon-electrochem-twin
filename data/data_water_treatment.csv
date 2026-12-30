@@ -1,126 +1,132 @@
-paper_id,process_family,control_mode,pollutant,initial_conc,catalyst_electrode,is_catalytic,ph,current_density_mA_cm2,catalyst_dose_g_L,dose_status,time_min,removal_pct,metric_type,sec_kWh_m3,reuse_cycle,is_replicate,replicate_group,exact_dup_flag
-Ozyurt2024_dalapon,hPEF,none,Dalapon,,rGO-Fe3O4-TiO2(3:1:1)_NrGO@CF_Pt,1,3.0,18.75,0.5,g/L_reported,60.0,88.0,verify_pdf,,1,0,,0
-Ozyurt2024_dalapon,hPEF,none,Dalapon,,rGO-Fe3O4-TiO2(1:3:1)_NrGO@CF_Pt,1,3.0,18.75,0.5,g/L_reported,60.0,90.0,verify_pdf,,1,0,,0
-Ozyurt2024_dalapon,hPEF,none,Dalapon,,rGO-Fe3O4-TiO2(1:1:3)_NrGO@CF_Pt,1,3.0,18.75,0.5,g/L_reported,60.0,97.0,verify_pdf,,1,0,,0
-Ozyurt2024_dalapon,hPEF,none,Dalapon,,rGO-Fe3O4-TiO2(1:1:1)_NrGO@CF_Pt,1,3.0,18.75,0.5,g/L_reported,60.0,100.0,verify_pdf,,1,0,,0
-Ozyurt2024_dalapon,hPEF,none,Dalapon,,rGO-Fe3O4-TiO2(1:1:1)_NrGO@CF_BDD,1,3.0,31.25,0.1,g/L_reported,30.0,100.0,verify_pdf,,1,0,,0
-Ozyurt2024_dalapon,hEF,none,Dalapon,,rGO-Fe3O4-TiO2(1:1:1)_NrGO@CF_BDD,1,3.0,31.25,0.1,g/L_reported,36.0,100.0,verify_pdf,,1,0,,0
-Ozyurt2024_dalapon,PC,none,Dalapon,,rGO-Fe3O4-TiO2(1:1:1),1,3.0,0.0,0.1,g/L_reported,60.0,64.0,verify_pdf,,1,0,,0
-Ozyurt2024_dalapon,PEF,none,Dalapon,,Fe2+_CF_Pt,1,3.0,18.75,,missing_Fe2_mM,60.0,91.0,verify_pdf,,1,0,,0
-Ozyurt2024_dalapon,PEF,none,Dalapon,,Fe2+_NrGO@CF_Pt,1,3.0,18.75,,missing_Fe2_mM,60.0,100.0,verify_pdf,,1,0,,0
-Ozyurt2024_dalapon,PEC,none,Dalapon,,TiO2_NrGO@CF_Pt,1,3.0,18.75,0.5,g/L_reported,60.0,61.0,verify_pdf,,1,0,,0
-Ozyurt2024_dalapon,hPEF,none,Dalapon,,Fe3O4_NrGO@CF_Pt,1,3.0,18.75,0.5,g/L_reported,60.0,57.0,verify_pdf,,1,0,,0
-Ozyurt2024_dalapon,AO,none,Dalapon,,BDD,0,3.0,18.75,0.0,g/L_reported,45.0,100.0,verify_pdf,,1,0,,0
-Ozyurt2024_dalapon,EF,none,Dalapon,,Fe2+_CF_BDD,1,3.0,18.75,,missing_Fe2_mM,36.0,100.0,verify_pdf,,1,0,,0
-Ozyurt2024_dalapon,PEF,none,Dalapon,,Fe2+_CF_BDD,1,3.0,18.75,,missing_Fe2_mM,36.0,100.0,verify_pdf,,1,0,,0
-Ozyurt2024_dalapon,PEF,none,Dalapon,,Fe2+_NrGO@CF_BDD,1,3.0,18.75,,missing_Fe2_mM,24.0,100.0,verify_pdf,,1,0,,0
-Ozyurt2024_dalapon,hPEF,none,Dalapon,,rGO-Fe3O4-TiO2(1:1:1)_NrGO@CF_BDD,1,3.0,18.75,0.5,g/L_reported,36.0,100.0,verify_pdf,,1,0,,0
-Ozyurt2024_dalapon,hPEF,none,Dalapon,,NrGO@CF_BDD,1,3.0,6.25,0.0,g/L_reported,60.0,47.0,verify_pdf,,1,0,,0
-Ozyurt2024_dalapon,hPEF,none,Dalapon,,rGO-Fe3O4-TiO2(1:1:1)_NrGO@CF_BDD,1,3.0,6.25,0.1,g/L_reported,60.0,100.0,verify_pdf,,1,0,,0
-Ozyurt2024_dalapon,hPEF,none,Dalapon,,rGO-Fe3O4-TiO2(1:1:1)_NrGO@CF_BDD,1,3.0,6.25,1.0,g/L_reported,60.0,92.0,verify_pdf,,1,0,,0
-Ozyurt2024_dalapon,hPEF,none,Dalapon,,rGO-Fe3O4-TiO2(1:1:1)_NrGO@CF_BDD,1,3.0,3.13,0.1,g/L_reported,60.0,75.0,verify_pdf,,1,0,,0
-Ozyurt2024_dalapon,hPEF,none,Dalapon,,rGO-Fe3O4-TiO2(1:1:1)_NrGO@CF_BDD,1,3.0,43.75,0.1,g/L_reported,30.0,100.0,verify_pdf,,1,0,,0
-Ozyurt2024_dalapon,hPEF,none,Dalapon,,rGO-Fe3O4-TiO2(1:1:1)_NrGO@CF_BDD,1,6.0,31.25,0.1,g/L_reported,30.0,100.0,verify_pdf,,1,0,,0
-Ozyurt2024_dalapon,hPEF,none,Dalapon,,rGO-Fe3O4-TiO2(1:1:1)_NrGO@CF_BDD,1,9.0,31.25,0.1,g/L_reported,30.0,92.0,verify_pdf,,1,0,,0
-Camcioglu2025_cytarabine,hEF,none,Cytarabine,0.1 mM,BDD / rGO-Fe3O4/CF (1:1),1,3.0,6.25,0.0,g/L_reported,60.0,62.6,verify_pdf,,1,0,,0
-Camcioglu2025_cytarabine,hEF,none,Cytarabine,0.1 mM,BDD / rGO-Fe3O4/CF (1:1),1,3.0,18.75,0.0,g/L_reported,60.0,87.6,verify_pdf,,1,0,,0
-Camcioglu2025_cytarabine,hEF,none,Cytarabine,0.1 mM,BDD / rGO-Fe3O4/CF (1:1),1,3.0,18.75,0.0,g/L_reported,240.0,98.2,verify_pdf,57.2,1,0,,0
-Camcioglu2025_cytarabine,hEF,none,Cytarabine,0.1 mM,BDD / rGO-Fe3O4/CF (1:1),1,3.0,31.25,0.0,g/L_reported,60.0,91.1,verify_pdf,,1,0,,0
-Camcioglu2025_cytarabine,hEF,none,Cytarabine,0.1 mM,BDD / rGO-Fe3O4/CF (1:1),1,3.0,62.5,0.0,g/L_reported,60.0,97.0,verify_pdf,,1,0,,0
-Camcioglu2025_cytarabine,hEF,none,Cytarabine,0.1 mM,BDD / rGO/CF (2:8) + CNT-Fe3O4,1,3.0,6.25,0.2,g/L_reported,25.0,100.0,verify_pdf,,1,0,,0
-Camcioglu2025_cytarabine,hEF,none,Cytarabine,0.1 mM,BDD / rGO/CF (2:8) + CNT-Fe3O4,1,3.0,6.25,1.0,g/L_reported,60.0,64.9,verify_pdf,,1,0,,0
-Camcioglu2025_cytarabine,hEF,none,Cytarabine,0.1 mM,BDD / rGO/CF (2:8) + CNT-Fe3O4,1,3.0,18.75,1.0,g/L_reported,60.0,92.5,verify_pdf,,1,0,,0
-Camcioglu2025_cytarabine,hEF,none,Cytarabine,0.1 mM,BDD / rGO/CF (2:8) + CNT-Fe3O4,1,3.0,18.75,1.0,g/L_reported,240.0,97.3,verify_pdf,,1,0,,0
-Camcioglu2025_cytarabine,hEF,none,Cytarabine,0.1 mM,BDD / rGO/CF (2:8) + CNT-Fe3O4,1,3.0,31.25,1.0,g/L_reported,60.0,96.9,verify_pdf,,1,0,,0
-Camcioglu2025_cytarabine,hEF,none,Cytarabine,0.1 mM,BDD / rGO/CF (2:8) + CNT-Fe3O4,1,3.0,62.5,1.0,g/L_reported,60.0,99.1,verify_pdf,,1,0,,0
-Demir2024_molnupiravir,hEF,none,Molnupiravir,0.1 mM,BDD / FeIIFeIIILDH@CF,1,3.0,9.38,0.0,g/L_reported,360.0,98.08,verify_pdf,,1,0,,0
-Demir2024_molnupiravir,hEF,none,Molnupiravir,0.1 mM,BDD / FeIIFeIIILDH@CF,1,3.0,9.38,0.0,g/L_reported,360.0,95.83,verify_pdf,,2,0,,0
-Demir2024_molnupiravir,hEF,none,Molnupiravir,0.1 mM,BDD / FeIIFeIIILDH@CF,1,3.0,9.38,0.0,g/L_reported,360.0,97.0,verify_pdf,,3,0,,0
-Demir2024_molnupiravir,hEF,none,Molnupiravir,0.1 mM,BDD / FeIIFeIIILDH@CF,1,3.0,9.38,0.0,g/L_reported,360.0,96.66,verify_pdf,,4,0,,0
-Demir2024_molnupiravir,hEF,none,Molnupiravir,0.1 mM,BDD / FeIIFeIIILDH@CF,1,3.0,9.38,0.0,g/L_reported,360.0,95.43,verify_pdf,,5,0,,0
-Demir2024_molnupiravir,hEF,none,Molnupiravir,0.1 mM,BDD / FeIIFeIIILDH@CF,1,3.0,15.63,0.0,g/L_reported,20.0,100.0,verify_pdf,,1,0,,0
-Camcioglu2024_PID,EC,PID,Pulp and paper mill wastewater,,6 Al electrodes (60x60x2 mm),0,6.45,5.56,,not_applicable,45.0,99.8,turbidity,19.53,1,0,,0
-Camcioglu2024_PID,EC,uncontrolled,Pulp and paper mill wastewater,,6 Al electrodes (60x60x2 mm),0,6.45,5.56,,not_applicable,45.0,95.74,turbidity_verify_pdf,26.14,1,0,,0
-Camcioglu2024_PID,EC,PID,Pulp and paper mill wastewater,,6 Al electrodes (60x60x2 mm),0,6.45,5.56,,not_applicable,10.0,98.5,turbidity,,1,0,,0
-Camcioglu2024_PID,EC,PID,Pulp and paper mill wastewater,,6 Al electrodes (60x60x2 mm),0,7.5,5.56,,not_applicable,45.0,100.0,turbidity_verify_pdf,,1,1,R21,1
-Camcioglu2024_PID,EC,PID,Pulp and paper mill wastewater,,6 Al electrodes (60x60x2 mm),0,12.45,5.56,,not_applicable,45.0,14.2,turbidity_verify_pdf,,1,0,,0
-Camcioglu2024_PID,EC,PID,Pulp and paper mill wastewater,,6 Al electrodes (60x60x2 mm),0,7.5,5.56,,not_applicable,45.0,99.99,turbidity_verify_pdf,,1,1,R21,0
-Camcioglu2024_PID,EC,PID,Pulp and paper mill wastewater,,6 Al electrodes (60x60x2 mm),0,7.5,5.56,,not_applicable,45.0,98.12,turbidity_verify_pdf,,1,1,R21,0
-Camcioglu2024_PID,EC,PID,Pulp and paper mill wastewater,,6 Al electrodes (60x60x2 mm),0,7.5,5.56,,not_applicable,45.0,98.68,turbidity_verify_pdf,,1,1,R21,0
-Camcioglu2024_PID,EC,PID,Pulp and paper mill wastewater,,6 Al electrodes (60x60x2 mm),0,2.55,5.56,,not_applicable,45.0,74.68,turbidity_verify_pdf,,1,0,,0
-Camcioglu2024_PID,EC,PID,Pulp and paper mill wastewater,,6 Al electrodes (60x60x2 mm),0,7.5,5.56,,not_applicable,45.0,99.34,turbidity_verify_pdf,,1,1,R21,0
-Camcioglu2024_PID,EC,PID,Pulp and paper mill wastewater,,6 Al electrodes (60x60x2 mm),0,11.0,5.56,,not_applicable,45.0,50.18,turbidity_verify_pdf,,1,1,R19,0
-Camcioglu2024_PID,EC,PID,Pulp and paper mill wastewater,,6 Al electrodes (60x60x2 mm),0,7.5,5.56,,not_applicable,45.0,100.0,turbidity_verify_pdf,,1,1,R21,1
-Camcioglu2024_PID,EC,PID,Pulp and paper mill wastewater,,6 Al electrodes (60x60x2 mm),0,4.0,5.56,,not_applicable,45.0,74.43,turbidity_verify_pdf,,1,1,R20,0
-Camcioglu2024_PID,EC,PID,Pulp and paper mill wastewater,,6 Al electrodes (60x60x2 mm),0,4.0,5.56,,not_applicable,45.0,69.43,turbidity_verify_pdf,,1,1,R20,0
-Camcioglu2024_PID,EC,PID,Pulp and paper mill wastewater,,6 Al electrodes (60x60x2 mm),0,11.0,5.56,,not_applicable,45.0,54.7,turbidity_verify_pdf,,1,1,R19,0
-Camcioglu2024_PID,EC,PID,Pulp and paper mill wastewater,,6 Al electrodes (60x60x2 mm),0,7.5,5.56,,not_applicable,45.0,98.83,turbidity_verify_pdf,,1,1,R21,0
-Camcioglu2024_PID,EC,PID,Pulp and paper mill wastewater,,6 Al electrodes (60x60x2 mm),0,7.5,5.56,,not_applicable,45.0,98.59,turbidity_verify_pdf,,1,1,R21,0
-Camcioglu2017_PSEP,EC-Al,GMV,Pulp and paper mill wastewater,,6 Al electrodes (60x60x2 mm),0,5.82,6.78,,not_applicable,10.83,42.21,verify_pdf,2.39,1,0,,0
-Camcioglu2017_PSEP,EC-Al,uncontrolled,Pulp and paper mill wastewater,,6 Al electrodes (60x60x2 mm),0,5.82,6.78,,not_applicable,10.83,28.84,verify_pdf,2.42,1,0,,0
-Camcioglu2017_PSEP,EC-Fe,GMV,Pulp and paper mill wastewater,,6 Fe electrodes (60x60x2 mm),0,5.42,7.67,,not_applicable,10.99,30.29,verify_pdf,2.83,1,0,,0
-Camcioglu2017_PSEP,EC-Fe,uncontrolled,Pulp and paper mill wastewater,,6 Fe electrodes (60x60x2 mm),0,5.42,7.67,,not_applicable,10.99,29.57,verify_pdf,3.11,1,0,,0
-Camcioglu2017_PSEP,EC-Al,GMV,Pulp and paper mill wastewater,,6 Al electrodes (60x60x2 mm),0,7.5,6.39,,not_applicable,25.0,37.84,verify_pdf,4.26,1,1,R05,0
-Camcioglu2017_PSEP,EC-Al,GMV,Pulp and paper mill wastewater,,6 Al electrodes (60x60x2 mm),0,5.25,8.19,,not_applicable,15.0,38.56,verify_pdf,4.12,1,1,R03,0
-Camcioglu2017_PSEP,EC-Al,GMV,Pulp and paper mill wastewater,,6 Al electrodes (60x60x2 mm),0,5.25,8.19,,not_applicable,35.0,45.04,verify_pdf,11.46,1,1,R04,0
-Camcioglu2017_PSEP,EC-Al,GMV,Pulp and paper mill wastewater,,6 Al electrodes (60x60x2 mm),0,7.5,6.39,,not_applicable,25.0,35.86,verify_pdf,5.46,1,1,R05,0
-Camcioglu2017_PSEP,EC-Al,GMV,Pulp and paper mill wastewater,,6 Al electrodes (60x60x2 mm),0,5.25,4.58,,not_applicable,35.0,43.6,verify_pdf,4.38,1,1,R02,0
-Camcioglu2017_PSEP,EC-Al,GMV,Pulp and paper mill wastewater,,6 Al electrodes (60x60x2 mm),0,9.75,8.19,,not_applicable,35.0,29.55,verify_pdf,8.63,1,1,R09,0
-Camcioglu2017_PSEP,EC-Al,GMV,Pulp and paper mill wastewater,,6 Al electrodes (60x60x2 mm),0,9.75,4.58,,not_applicable,35.0,32.76,verify_pdf,3.7,1,1,R07,0
-Camcioglu2017_PSEP,EC-Al,GMV,Pulp and paper mill wastewater,,6 Al electrodes (60x60x2 mm),0,7.5,6.39,,not_applicable,25.0,35.84,verify_pdf,5.18,1,1,R05,0
-Camcioglu2017_PSEP,EC-Al,GMV,Pulp and paper mill wastewater,,6 Al electrodes (60x60x2 mm),0,9.75,8.19,,not_applicable,15.0,25.19,verify_pdf,4.64,1,1,R08,0
-Camcioglu2017_PSEP,EC-Al,GMV,Pulp and paper mill wastewater,,6 Al electrodes (60x60x2 mm),0,7.5,6.39,,not_applicable,25.0,35.81,verify_pdf,5.11,1,1,R05,0
-Camcioglu2017_PSEP,EC-Al,GMV,Pulp and paper mill wastewater,,6 Al electrodes (60x60x2 mm),0,9.75,8.19,,not_applicable,15.0,29.55,verify_pdf,4.8,1,1,R08,0
-Camcioglu2017_PSEP,EC-Al,GMV,Pulp and paper mill wastewater,,6 Al electrodes (60x60x2 mm),0,5.25,4.58,,not_applicable,15.0,40.84,verify_pdf,1.52,1,1,R01,0
-Camcioglu2017_PSEP,EC-Al,GMV,Pulp and paper mill wastewater,,6 Al electrodes (60x60x2 mm),0,7.5,6.39,,not_applicable,25.0,33.35,verify_pdf,4.51,1,1,R05,0
-Camcioglu2017_PSEP,EC-Al,GMV,Pulp and paper mill wastewater,,6 Al electrodes (60x60x2 mm),0,3.0,6.39,,not_applicable,25.0,31.47,verify_pdf,4.26,1,0,,0
-Camcioglu2017_PSEP,EC-Al,GMV,Pulp and paper mill wastewater,,6 Al electrodes (60x60x2 mm),0,7.5,6.39,,not_applicable,5.0,40.72,verify_pdf,0.97,1,0,,0
-Camcioglu2017_PSEP,EC-Al,GMV,Pulp and paper mill wastewater,,6 Al electrodes (60x60x2 mm),0,7.5,6.39,,not_applicable,45.0,38.56,verify_pdf,9.54,1,0,,0
-Camcioglu2017_PSEP,EC-Al,GMV,Pulp and paper mill wastewater,,6 Al electrodes (60x60x2 mm),0,7.5,2.78,,not_applicable,25.0,29.03,verify_pdf,1.16,1,0,,0
-Camcioglu2017_PSEP,EC-Al,GMV,Pulp and paper mill wastewater,,6 Al electrodes (60x60x2 mm),0,7.5,6.39,,not_applicable,25.0,35.71,verify_pdf,5.2,1,1,R05,0
-Camcioglu2017_PSEP,EC-Al,GMV,Pulp and paper mill wastewater,,6 Al electrodes (60x60x2 mm),0,5.25,4.58,,not_applicable,35.0,40.72,verify_pdf,3.21,1,1,R02,0
-Camcioglu2017_PSEP,EC-Al,GMV,Pulp and paper mill wastewater,,6 Al electrodes (60x60x2 mm),0,5.25,8.19,,not_applicable,15.0,50.45,verify_pdf,5.34,1,1,R03,0
-Camcioglu2017_PSEP,EC-Al,GMV,Pulp and paper mill wastewater,,6 Al electrodes (60x60x2 mm),0,12.0,6.39,,not_applicable,25.0,20.19,verify_pdf,4.9,1,0,,0
-Camcioglu2017_PSEP,EC-Al,GMV,Pulp and paper mill wastewater,,6 Al electrodes (60x60x2 mm),0,7.5,6.39,,not_applicable,25.0,35.91,verify_pdf,5.39,1,1,R05,0
-Camcioglu2017_PSEP,EC-Al,GMV,Pulp and paper mill wastewater,,6 Al electrodes (60x60x2 mm),0,5.25,8.19,,not_applicable,35.0,44.58,verify_pdf,10.58,1,1,R04,0
-Camcioglu2017_PSEP,EC-Al,GMV,Pulp and paper mill wastewater,,6 Al electrodes (60x60x2 mm),0,7.5,6.39,,not_applicable,25.0,37.37,verify_pdf,5.59,1,1,R05,0
-Camcioglu2017_PSEP,EC-Al,GMV,Pulp and paper mill wastewater,,6 Al electrodes (60x60x2 mm),0,9.75,4.58,,not_applicable,35.0,28.11,verify_pdf,3.74,1,1,R07,0
-Camcioglu2017_PSEP,EC-Al,GMV,Pulp and paper mill wastewater,,6 Al electrodes (60x60x2 mm),0,9.75,4.58,,not_applicable,15.0,22.31,verify_pdf,1.91,1,1,R06,0
-Camcioglu2017_PSEP,EC-Al,GMV,Pulp and paper mill wastewater,,6 Al electrodes (60x60x2 mm),0,9.75,4.58,,not_applicable,15.0,26.67,verify_pdf,1.35,1,1,R06,0
-Camcioglu2017_PSEP,EC-Al,GMV,Pulp and paper mill wastewater,,6 Al electrodes (60x60x2 mm),0,7.5,6.39,,not_applicable,25.0,36.83,verify_pdf,6.51,1,1,R05,0
-Camcioglu2017_PSEP,EC-Al,GMV,Pulp and paper mill wastewater,,6 Al electrodes (60x60x2 mm),0,9.75,8.19,,not_applicable,35.0,27.04,verify_pdf,13.0,1,1,R09,0
-Camcioglu2017_PSEP,EC-Al,GMV,Pulp and paper mill wastewater,,6 Al electrodes (60x60x2 mm),0,5.25,4.58,,not_applicable,15.0,40.2,verify_pdf,1.65,1,1,R01,0
-Camcioglu2017_PSEP,EC-Al,GMV,Pulp and paper mill wastewater,,6 Al electrodes (60x60x2 mm),0,7.5,10.0,,not_applicable,25.0,35.68,verify_pdf,12.96,1,0,,0
-Camcioglu2017_PSEP,EC-Al,GMV,Pulp and paper mill wastewater,,6 Al electrodes (60x60x2 mm),0,7.5,6.39,,not_applicable,25.0,35.89,verify_pdf,5.22,1,1,R05,0
-Camcioglu2017_PSEP,EC-Fe,GMV,Pulp and paper mill wastewater,,6 Fe electrodes (60x60x2 mm),0,7.5,6.39,,not_applicable,25.0,28.47,verify_pdf,4.37,1,1,R14,0
-Camcioglu2017_PSEP,EC-Fe,GMV,Pulp and paper mill wastewater,,6 Fe electrodes (60x60x2 mm),0,5.25,8.19,,not_applicable,15.0,27.03,verify_pdf,3.78,1,1,R12,0
-Camcioglu2017_PSEP,EC-Fe,GMV,Pulp and paper mill wastewater,,6 Fe electrodes (60x60x2 mm),0,5.25,8.19,,not_applicable,35.0,35.99,verify_pdf,10.68,1,1,R13,0
-Camcioglu2017_PSEP,EC-Fe,GMV,Pulp and paper mill wastewater,,6 Fe electrodes (60x60x2 mm),0,7.5,6.39,,not_applicable,25.0,32.58,verify_pdf,5.78,1,1,R14,0
-Camcioglu2017_PSEP,EC-Fe,GMV,Pulp and paper mill wastewater,,6 Fe electrodes (60x60x2 mm),0,5.25,4.58,,not_applicable,35.0,31.71,verify_pdf,3.86,1,1,R11,0
-Camcioglu2017_PSEP,EC-Fe,GMV,Pulp and paper mill wastewater,,6 Fe electrodes (60x60x2 mm),0,9.75,8.19,,not_applicable,35.0,38.04,verify_pdf,9.23,1,1,R18,0
-Camcioglu2017_PSEP,EC-Fe,GMV,Pulp and paper mill wastewater,,6 Fe electrodes (60x60x2 mm),0,9.75,4.58,,not_applicable,35.0,27.59,verify_pdf,3.7,1,1,R16,0
-Camcioglu2017_PSEP,EC-Fe,GMV,Pulp and paper mill wastewater,,6 Fe electrodes (60x60x2 mm),0,7.5,6.39,,not_applicable,25.0,32.79,verify_pdf,5.67,1,1,R14,0
-Camcioglu2017_PSEP,EC-Fe,GMV,Pulp and paper mill wastewater,,6 Fe electrodes (60x60x2 mm),0,9.75,8.19,,not_applicable,15.0,32.79,verify_pdf,5.02,1,1,R17,0
-Camcioglu2017_PSEP,EC-Fe,GMV,Pulp and paper mill wastewater,,6 Fe electrodes (60x60x2 mm),0,7.5,6.39,,not_applicable,25.0,32.37,verify_pdf,5.83,1,1,R14,0
-Camcioglu2017_PSEP,EC-Fe,GMV,Pulp and paper mill wastewater,,6 Fe electrodes (60x60x2 mm),0,9.75,8.19,,not_applicable,15.0,30.27,verify_pdf,4.99,1,1,R17,0
-Camcioglu2017_PSEP,EC-Fe,GMV,Pulp and paper mill wastewater,,6 Fe electrodes (60x60x2 mm),0,5.25,4.58,,not_applicable,15.0,26.78,verify_pdf,1.48,1,1,R10,0
-Camcioglu2017_PSEP,EC-Fe,GMV,Pulp and paper mill wastewater,,6 Fe electrodes (60x60x2 mm),0,7.5,6.39,,not_applicable,25.0,29.69,verify_pdf,4.46,1,1,R14,0
-Camcioglu2017_PSEP,EC-Fe,GMV,Pulp and paper mill wastewater,,6 Fe electrodes (60x60x2 mm),0,3.0,6.39,,not_applicable,25.0,33.39,verify_pdf,4.48,1,0,,0
-Camcioglu2017_PSEP,EC-Fe,GMV,Pulp and paper mill wastewater,,6 Fe electrodes (60x60x2 mm),0,7.5,6.39,,not_applicable,5.0,31.75,verify_pdf,1.1,1,0,,0
-Camcioglu2017_PSEP,EC-Fe,GMV,Pulp and paper mill wastewater,,6 Fe electrodes (60x60x2 mm),0,7.5,6.39,,not_applicable,45.0,32.59,verify_pdf,9.88,1,0,,0
-Camcioglu2017_PSEP,EC-Fe,GMV,Pulp and paper mill wastewater,,6 Fe electrodes (60x60x2 mm),0,7.5,2.78,,not_applicable,25.0,30.68,verify_pdf,1.16,1,0,,0
-Camcioglu2017_PSEP,EC-Fe,GMV,Pulp and paper mill wastewater,,6 Fe electrodes (60x60x2 mm),0,7.5,6.39,,not_applicable,25.0,32.07,verify_pdf,5.36,1,1,R14,0
-Camcioglu2017_PSEP,EC-Fe,GMV,Pulp and paper mill wastewater,,6 Fe electrodes (60x60x2 mm),0,5.25,4.58,,not_applicable,35.0,27.75,verify_pdf,3.13,1,1,R11,0
-Camcioglu2017_PSEP,EC-Fe,GMV,Pulp and paper mill wastewater,,6 Fe electrodes (60x60x2 mm),0,5.25,8.19,,not_applicable,15.0,47.29,verify_pdf,4.89,1,1,R12,0
-Camcioglu2017_PSEP,EC-Fe,GMV,Pulp and paper mill wastewater,,6 Fe electrodes (60x60x2 mm),0,12.0,6.39,,not_applicable,25.0,25.04,verify_pdf,4.57,1,0,,0
-Camcioglu2017_PSEP,EC-Fe,GMV,Pulp and paper mill wastewater,,6 Fe electrodes (60x60x2 mm),0,7.5,6.39,,not_applicable,25.0,33.17,verify_pdf,5.67,1,1,R14,0
-Camcioglu2017_PSEP,EC-Fe,GMV,Pulp and paper mill wastewater,,6 Fe electrodes (60x60x2 mm),0,5.25,8.19,,not_applicable,35.0,30.99,verify_pdf,9.25,1,1,R13,0
-Camcioglu2017_PSEP,EC-Fe,GMV,Pulp and paper mill wastewater,,6 Fe electrodes (60x60x2 mm),0,7.5,6.39,,not_applicable,25.0,32.43,verify_pdf,5.69,1,1,R14,0
-Camcioglu2017_PSEP,EC-Fe,GMV,Pulp and paper mill wastewater,,6 Fe electrodes (60x60x2 mm),0,9.75,4.58,,not_applicable,35.0,35.68,verify_pdf,4.13,1,1,R16,0
-Camcioglu2017_PSEP,EC-Fe,GMV,Pulp and paper mill wastewater,,6 Fe electrodes (60x60x2 mm),0,9.75,4.58,,not_applicable,15.0,30.99,verify_pdf,2.03,1,1,R15,0
-Camcioglu2017_PSEP,EC-Fe,GMV,Pulp and paper mill wastewater,,6 Fe electrodes (60x60x2 mm),0,9.75,4.58,,not_applicable,15.0,32.43,verify_pdf,1.81,1,1,R15,0
-Camcioglu2017_PSEP,EC-Fe,GMV,Pulp and paper mill wastewater,,6 Fe electrodes (60x60x2 mm),0,7.5,6.39,,not_applicable,25.0,36.63,verify_pdf,6.94,1,1,R14,0
-Camcioglu2017_PSEP,EC-Fe,GMV,Pulp and paper mill wastewater,,6 Fe electrodes (60x60x2 mm),0,9.75,8.19,,not_applicable,35.0,35.72,verify_pdf,14.49,1,1,R18,0
-Camcioglu2017_PSEP,EC-Fe,GMV,Pulp and paper mill wastewater,,6 Fe electrodes (60x60x2 mm),0,5.25,4.58,,not_applicable,15.0,29.91,verify_pdf,1.55,1,1,R10,0
-Camcioglu2017_PSEP,EC-Fe,GMV,Pulp and paper mill wastewater,,6 Fe electrodes (60x60x2 mm),0,7.5,10.0,,not_applicable,25.0,34.91,verify_pdf,12.15,1,0,,0
-Camcioglu2017_PSEP,EC-Fe,GMV,Pulp and paper mill wastewater,,6 Fe electrodes (60x60x2 mm),0,7.5,6.39,,not_applicable,25.0,33.51,verify_pdf,5.11,1,1,R14,0
+paper_id,process_type,pollutant,catalyst_electrode,ph,current_density_mA_cm2,catalyst_dose_g_L,time_min,removal_pct,sec_kWh_m3,reuse_cycle
+Ozyurt2024_dalapon,hPEF,dalapon,rGO-Fe3O4-TiO2(3:1:1)_NrGO@CF_Pt,3.0,18.75,0.5,60.0,88.0,,1
+Ozyurt2024_dalapon,hPEF,dalapon,rGO-Fe3O4-TiO2(1:3:1)_NrGO@CF_Pt,3.0,18.75,0.5,60.0,90.0,,1
+Ozyurt2024_dalapon,hPEF,dalapon,rGO-Fe3O4-TiO2(1:1:3)_NrGO@CF_Pt,3.0,18.75,0.5,60.0,97.0,,1
+Ozyurt2024_dalapon,hPEF,dalapon,rGO-Fe3O4-TiO2(1:1:1)_NrGO@CF_Pt,3.0,18.75,0.5,60.0,100.0,,1
+Ozyurt2024_dalapon,hPEF,dalapon,rGO-Fe3O4-TiO2(1:1:1)_NrGO@CF_BDD,3.0,31.25,0.1,30.0,100.0,,1
+Ozyurt2024_dalapon,hEF,dalapon,rGO-Fe3O4-TiO2(1:1:1)_NrGO@CF_BDD,3.0,31.25,0.1,36.0,100.0,,1
+Ozyurt2024_dalapon,PC,dalapon,rGO-Fe3O4-TiO2(1:1:1),3.0,0.0,0.1,60.0,64.0,,1
+Ozyurt2024_dalapon,PEF,dalapon,Fe2+_CF_Pt,3.0,18.75,,60.0,91.0,,1
+Ozyurt2024_dalapon,PEF,dalapon,Fe2+_NrGO@CF_Pt,3.0,18.75,,60.0,100.0,,1
+Ozyurt2024_dalapon,PEC,dalapon,TiO2_NrGO@CF_Pt,3.0,18.75,0.5,60.0,61.0,,1
+Ozyurt2024_dalapon,hPEF,dalapon,Fe3O4_NrGO@CF_Pt,3.0,18.75,0.5,60.0,57.0,,1
+Ozyurt2024_dalapon,AO,dalapon,BDD,3.0,18.75,0.0,45.0,100.0,,1
+Ozyurt2024_dalapon,EF,dalapon,Fe2+_CF_BDD,3.0,18.75,,36.0,100.0,,1
+Ozyurt2024_dalapon,PEF,dalapon,Fe2+_CF_BDD,3.0,18.75,,36.0,100.0,,1
+Ozyurt2024_dalapon,PEF,dalapon,Fe2+_NrGO@CF_BDD,3.0,18.75,,24.0,100.0,,1
+Ozyurt2024_dalapon,hPEF,dalapon,rGO-Fe3O4-TiO2(1:1:1)_NrGO@CF_BDD,3.0,18.75,0.5,36.0,100.0,,1
+Ozyurt2024_dalapon,hPEF,dalapon,NrGO@CF_BDD,3.0,6.25,0.0,60.0,47.0,,1
+Ozyurt2024_dalapon,hPEF,dalapon,rGO-Fe3O4-TiO2(1:1:1)_NrGO@CF_BDD,3.0,6.25,0.1,60.0,100.0,,1
+Ozyurt2024_dalapon,hPEF,dalapon,rGO-Fe3O4-TiO2(1:1:1)_NrGO@CF_BDD,3.0,6.25,1.0,60.0,92.0,,1
+Ozyurt2024_dalapon,hPEF,dalapon,rGO-Fe3O4-TiO2(1:1:1)_NrGO@CF_BDD,3.0,3.13,0.1,60.0,75.0,,1
+Ozyurt2024_dalapon,hPEF,dalapon,rGO-Fe3O4-TiO2(1:1:1)_NrGO@CF_BDD,3.0,43.75,0.1,30.0,100.0,,1
+Ozyurt2024_dalapon,hPEF,dalapon,rGO-Fe3O4-TiO2(1:1:1)_NrGO@CF_BDD,6.0,31.25,0.1,30.0,100.0,,1
+Ozyurt2024_dalapon,hPEF,dalapon,rGO-Fe3O4-TiO2(1:1:1)_NrGO@CF_BDD,9.0,31.25,0.1,30.0,92.0,,1
+Camcioglu2025_cytarabine,hEF,Cytarabine (0.1 mM),BDD / rGO-Fe3O4/CF (1:1),3.0,6.25,0.0,60.0,62.6,,1
+Camcioglu2025_cytarabine,hEF,Cytarabine (0.1 mM),BDD / rGO-Fe3O4/CF (1:1),3.0,18.75,0.0,60.0,87.6,,1
+Camcioglu2025_cytarabine,hEF,Cytarabine (0.1 mM),BDD / rGO-Fe3O4/CF (1:1),3.0,18.75,0.0,240.0,98.2,57.2,1
+Camcioglu2025_cytarabine,hEF,Cytarabine (0.1 mM),BDD / rGO-Fe3O4/CF (1:1),3.0,31.25,0.0,60.0,91.1,,1
+Camcioglu2025_cytarabine,hEF,Cytarabine (0.1 mM),BDD / rGO-Fe3O4/CF (1:1),3.0,62.5,0.0,60.0,97.0,,1
+Camcioglu2025_cytarabine,hEF,Cytarabine (0.1 mM),BDD / rGO/CF (2:8) + CNT-Fe3O4,3.0,6.25,0.2,25.0,100.0,,1
+Camcioglu2025_cytarabine,hEF,Cytarabine (0.1 mM),BDD / rGO/CF (2:8) + CNT-Fe3O4,3.0,6.25,1.0,60.0,64.9,,1
+Camcioglu2025_cytarabine,hEF,Cytarabine (0.1 mM),BDD / rGO/CF (2:8) + CNT-Fe3O4,3.0,18.75,1.0,60.0,92.5,,1
+Camcioglu2025_cytarabine,hEF,Cytarabine (0.1 mM),BDD / rGO/CF (2:8) + CNT-Fe3O4,3.0,18.75,1.0,240.0,97.3,,1
+Camcioglu2025_cytarabine,hEF,Cytarabine (0.1 mM),BDD / rGO/CF (2:8) + CNT-Fe3O4,3.0,31.25,1.0,60.0,96.9,,1
+Camcioglu2025_cytarabine,hEF,Cytarabine (0.1 mM),BDD / rGO/CF (2:8) + CNT-Fe3O4,3.0,62.5,1.0,60.0,99.1,,1
+Demir2024_molnupiravir,CEF,Molnupiravir (0.1 mM),BDD / raw CF + 0.1 mM Fe2+,3.0,1.56,,360.0,,,1
+Demir2024_molnupiravir,CEF,Molnupiravir (0.1 mM),BDD / raw CF + 0.1 mM Fe2+,3.0,3.13,,360.0,,,1
+Demir2024_molnupiravir,CEF,Molnupiravir (0.1 mM),BDD / raw CF + 0.1 mM Fe2+,3.0,9.38,,360.0,,,1
+Demir2024_molnupiravir,CEF,Molnupiravir (0.1 mM),BDD / raw CF + 0.1 mM Fe2+,3.0,15.63,,30.0,100.0,,1
+Demir2024_molnupiravir,hEF,Molnupiravir (0.1 mM),BDD / FeIIFeIIILDH@CF,3.0,1.56,0.0,360.0,,,1
+Demir2024_molnupiravir,hEF,Molnupiravir (0.1 mM),BDD / FeIIFeIIILDH@CF,3.0,3.13,0.0,360.0,,,1
+Demir2024_molnupiravir,hEF,Molnupiravir (0.1 mM),BDD / FeIIFeIIILDH@CF,3.0,9.38,0.0,360.0,98.08,,1
+Demir2024_molnupiravir,hEF,Molnupiravir (0.1 mM),BDD / FeIIFeIIILDH@CF,3.0,9.38,0.0,360.0,95.83,,2
+Demir2024_molnupiravir,hEF,Molnupiravir (0.1 mM),BDD / FeIIFeIIILDH@CF,3.0,9.38,0.0,360.0,97.0,,3
+Demir2024_molnupiravir,hEF,Molnupiravir (0.1 mM),BDD / FeIIFeIIILDH@CF,3.0,9.38,0.0,360.0,96.66,,4
+Demir2024_molnupiravir,hEF,Molnupiravir (0.1 mM),BDD / FeIIFeIIILDH@CF,3.0,9.38,0.0,360.0,95.43,,5
+Demir2024_molnupiravir,hEF,Molnupiravir (0.1 mM),BDD / FeIIFeIIILDH@CF,3.0,15.63,0.0,20.0,100.0,,1
+Camcioglu2024_PID,EC (PID controlled),Pulp and paper mill wastewater,6 Al electrodes (60x60x2 mm),6.45,5.56,,45.0,99.8,19.53,1
+Camcioglu2024_PID,EC (uncontrolled),Pulp and paper mill wastewater,6 Al electrodes (60x60x2 mm),6.45,5.56,,45.0,95.74,26.14,1
+Camcioglu2024_PID,EC (PID controlled),Pulp and paper mill wastewater,6 Al electrodes (60x60x2 mm),6.45,5.56,,10.0,98.5,,1
+Camcioglu2024_PID,EC (PID controlled),Pulp and paper mill wastewater,6 Al electrodes (60x60x2 mm),7.5,5.56,,45.0,100.0,,1
+Camcioglu2024_PID,EC (PID controlled),Pulp and paper mill wastewater,6 Al electrodes (60x60x2 mm),12.45,5.56,,45.0,14.2,,1
+Camcioglu2024_PID,EC (PID controlled),Pulp and paper mill wastewater,6 Al electrodes (60x60x2 mm),7.5,5.56,,45.0,99.99,,1
+Camcioglu2024_PID,EC (PID controlled),Pulp and paper mill wastewater,6 Al electrodes (60x60x2 mm),7.5,5.56,,45.0,98.12,,1
+Camcioglu2024_PID,EC (PID controlled),Pulp and paper mill wastewater,6 Al electrodes (60x60x2 mm),7.5,5.56,,45.0,98.68,,1
+Camcioglu2024_PID,EC (PID controlled),Pulp and paper mill wastewater,6 Al electrodes (60x60x2 mm),2.55,5.56,,45.0,74.68,,1
+Camcioglu2024_PID,EC (PID controlled),Pulp and paper mill wastewater,6 Al electrodes (60x60x2 mm),7.5,5.56,,45.0,99.34,,1
+Camcioglu2024_PID,EC (PID controlled),Pulp and paper mill wastewater,6 Al electrodes (60x60x2 mm),11.0,5.56,,45.0,50.18,,1
+Camcioglu2024_PID,EC (PID controlled),Pulp and paper mill wastewater,6 Al electrodes (60x60x2 mm),7.5,5.56,,45.0,100.0,,1
+Camcioglu2024_PID,EC (PID controlled),Pulp and paper mill wastewater,6 Al electrodes (60x60x2 mm),4.0,5.56,,45.0,74.43,,1
+Camcioglu2024_PID,EC (PID controlled),Pulp and paper mill wastewater,6 Al electrodes (60x60x2 mm),4.0,5.56,,45.0,69.43,,1
+Camcioglu2024_PID,EC (PID controlled),Pulp and paper mill wastewater,6 Al electrodes (60x60x2 mm),11.0,5.56,,45.0,54.7,,1
+Camcioglu2024_PID,EC (PID controlled),Pulp and paper mill wastewater,6 Al electrodes (60x60x2 mm),7.5,5.56,,45.0,98.83,,1
+Camcioglu2024_PID,EC (PID controlled),Pulp and paper mill wastewater,6 Al electrodes (60x60x2 mm),7.5,5.56,,45.0,98.59,,1
+Camcioglu2017_PSEP,EC-Al (GMV controlled),Pulp and paper mill wastewater,6 Al electrodes (60x60x2 mm),5.82,6.78,,10.83,42.21,2.39,1
+Camcioglu2017_PSEP,EC-Al (uncontrolled),Pulp and paper mill wastewater,6 Al electrodes (60x60x2 mm),5.82,6.78,,10.83,28.84,2.42,1
+Camcioglu2017_PSEP,EC-Fe (GMV controlled),Pulp and paper mill wastewater,6 Fe electrodes (60x60x2 mm),5.42,7.67,,10.99,30.29,2.83,1
+Camcioglu2017_PSEP,EC-Fe (uncontrolled),Pulp and paper mill wastewater,6 Fe electrodes (60x60x2 mm),5.42,7.67,,10.99,29.57,3.11,1
+Camcioglu2017_PSEP,EC-Al (GMV controlled),Pulp and paper mill wastewater,6 Al electrodes (60x60x2 mm),7.5,6.39,,25.0,37.84,4.26,1
+Camcioglu2017_PSEP,EC-Al (GMV controlled),Pulp and paper mill wastewater,6 Al electrodes (60x60x2 mm),5.25,8.19,,15.0,38.56,4.12,1
+Camcioglu2017_PSEP,EC-Al (GMV controlled),Pulp and paper mill wastewater,6 Al electrodes (60x60x2 mm),5.25,8.19,,35.0,45.04,11.46,1
+Camcioglu2017_PSEP,EC-Al (GMV controlled),Pulp and paper mill wastewater,6 Al electrodes (60x60x2 mm),7.5,6.39,,25.0,35.86,5.46,1
+Camcioglu2017_PSEP,EC-Al (GMV controlled),Pulp and paper mill wastewater,6 Al electrodes (60x60x2 mm),5.25,4.58,,35.0,43.6,4.38,1
+Camcioglu2017_PSEP,EC-Al (GMV controlled),Pulp and paper mill wastewater,6 Al electrodes (60x60x2 mm),9.75,8.19,,35.0,29.55,8.63,1
+Camcioglu2017_PSEP,EC-Al (GMV controlled),Pulp and paper mill wastewater,6 Al electrodes (60x60x2 mm),9.75,4.58,,35.0,32.76,3.7,1
+Camcioglu2017_PSEP,EC-Al (GMV controlled),Pulp and paper mill wastewater,6 Al electrodes (60x60x2 mm),7.5,6.39,,25.0,35.84,5.18,1
+Camcioglu2017_PSEP,EC-Al (GMV controlled),Pulp and paper mill wastewater,6 Al electrodes (60x60x2 mm),9.75,8.19,,15.0,25.19,4.64,1
+Camcioglu2017_PSEP,EC-Al (GMV controlled),Pulp and paper mill wastewater,6 Al electrodes (60x60x2 mm),7.5,6.39,,25.0,35.81,5.11,1
+Camcioglu2017_PSEP,EC-Al (GMV controlled),Pulp and paper mill wastewater,6 Al electrodes (60x60x2 mm),9.75,8.19,,15.0,29.55,4.8,1
+Camcioglu2017_PSEP,EC-Al (GMV controlled),Pulp and paper mill wastewater,6 Al electrodes (60x60x2 mm),5.25,4.58,,15.0,40.84,1.52,1
+Camcioglu2017_PSEP,EC-Al (GMV controlled),Pulp and paper mill wastewater,6 Al electrodes (60x60x2 mm),7.5,6.39,,25.0,33.35,4.51,1
+Camcioglu2017_PSEP,EC-Al (GMV controlled),Pulp and paper mill wastewater,6 Al electrodes (60x60x2 mm),3.0,6.39,,25.0,31.47,4.26,1
+Camcioglu2017_PSEP,EC-Al (GMV controlled),Pulp and paper mill wastewater,6 Al electrodes (60x60x2 mm),7.5,6.39,,5.0,40.72,0.97,1
+Camcioglu2017_PSEP,EC-Al (GMV controlled),Pulp and paper mill wastewater,6 Al electrodes (60x60x2 mm),7.5,6.39,,45.0,38.56,9.54,1
+Camcioglu2017_PSEP,EC-Al (GMV controlled),Pulp and paper mill wastewater,6 Al electrodes (60x60x2 mm),7.5,2.78,,25.0,29.03,1.16,1
+Camcioglu2017_PSEP,EC-Al (GMV controlled),Pulp and paper mill wastewater,6 Al electrodes (60x60x2 mm),7.5,6.39,,25.0,35.71,5.2,1
+Camcioglu2017_PSEP,EC-Al (GMV controlled),Pulp and paper mill wastewater,6 Al electrodes (60x60x2 mm),5.25,4.58,,35.0,40.72,3.21,1
+Camcioglu2017_PSEP,EC-Al (GMV controlled),Pulp and paper mill wastewater,6 Al electrodes (60x60x2 mm),5.25,8.19,,15.0,50.45,5.34,1
+Camcioglu2017_PSEP,EC-Al (GMV controlled),Pulp and paper mill wastewater,6 Al electrodes (60x60x2 mm),12.0,6.39,,25.0,20.19,4.9,1
+Camcioglu2017_PSEP,EC-Al (GMV controlled),Pulp and paper mill wastewater,6 Al electrodes (60x60x2 mm),7.5,6.39,,25.0,35.91,5.39,1
+Camcioglu2017_PSEP,EC-Al (GMV controlled),Pulp and paper mill wastewater,6 Al electrodes (60x60x2 mm),5.25,8.19,,35.0,44.58,10.58,1
+Camcioglu2017_PSEP,EC-Al (GMV controlled),Pulp and paper mill wastewater,6 Al electrodes (60x60x2 mm),7.5,6.39,,25.0,37.37,5.59,1
+Camcioglu2017_PSEP,EC-Al (GMV controlled),Pulp and paper mill wastewater,6 Al electrodes (60x60x2 mm),9.75,4.58,,35.0,28.11,3.74,1
+Camcioglu2017_PSEP,EC-Al (GMV controlled),Pulp and paper mill wastewater,6 Al electrodes (60x60x2 mm),9.75,4.58,,15.0,22.31,1.91,1
+Camcioglu2017_PSEP,EC-Al (GMV controlled),Pulp and paper mill wastewater,6 Al electrodes (60x60x2 mm),9.75,4.58,,15.0,26.67,1.35,1
+Camcioglu2017_PSEP,EC-Al (GMV controlled),Pulp and paper mill wastewater,6 Al electrodes (60x60x2 mm),7.5,6.39,,25.0,36.83,6.51,1
+Camcioglu2017_PSEP,EC-Al (GMV controlled),Pulp and paper mill wastewater,6 Al electrodes (60x60x2 mm),9.75,8.19,,35.0,27.04,13.0,1
+Camcioglu2017_PSEP,EC-Al (GMV controlled),Pulp and paper mill wastewater,6 Al electrodes (60x60x2 mm),5.25,4.58,,15.0,40.2,1.65,1
+Camcioglu2017_PSEP,EC-Al (GMV controlled),Pulp and paper mill wastewater,6 Al electrodes (60x60x2 mm),7.5,10.0,,25.0,35.68,12.96,1
+Camcioglu2017_PSEP,EC-Al (GMV controlled),Pulp and paper mill wastewater,6 Al electrodes (60x60x2 mm),7.5,6.39,,25.0,35.89,5.22,1
+Camcioglu2017_PSEP,EC-Fe (GMV controlled),Pulp and paper mill wastewater,6 Fe electrodes (60x60x2 mm),7.5,6.39,,25.0,28.47,4.37,1
+Camcioglu2017_PSEP,EC-Fe (GMV controlled),Pulp and paper mill wastewater,6 Fe electrodes (60x60x2 mm),5.25,8.19,,15.0,27.03,3.78,1
+Camcioglu2017_PSEP,EC-Fe (GMV controlled),Pulp and paper mill wastewater,6 Fe electrodes (60x60x2 mm),5.25,8.19,,35.0,35.99,10.68,1
+Camcioglu2017_PSEP,EC-Fe (GMV controlled),Pulp and paper mill wastewater,6 Fe electrodes (60x60x2 mm),7.5,6.39,,25.0,32.58,5.78,1
+Camcioglu2017_PSEP,EC-Fe (GMV controlled),Pulp and paper mill wastewater,6 Fe electrodes (60x60x2 mm),5.25,4.58,,35.0,31.71,3.86,1
+Camcioglu2017_PSEP,EC-Fe (GMV controlled),Pulp and paper mill wastewater,6 Fe electrodes (60x60x2 mm),9.75,8.19,,35.0,38.04,9.23,1
+Camcioglu2017_PSEP,EC-Fe (GMV controlled),Pulp and paper mill wastewater,6 Fe electrodes (60x60x2 mm),9.75,4.58,,35.0,27.59,3.7,1
+Camcioglu2017_PSEP,EC-Fe (GMV controlled),Pulp and paper mill wastewater,6 Fe electrodes (60x60x2 mm),7.5,6.39,,25.0,32.79,5.67,1
+Camcioglu2017_PSEP,EC-Fe (GMV controlled),Pulp and paper mill wastewater,6 Fe electrodes (60x60x2 mm),9.75,8.19,,15.0,32.79,5.02,1
+Camcioglu2017_PSEP,EC-Fe (GMV controlled),Pulp and paper mill wastewater,6 Fe electrodes (60x60x2 mm),7.5,6.39,,25.0,32.37,5.83,1
+Camcioglu2017_PSEP,EC-Fe (GMV controlled),Pulp and paper mill wastewater,6 Fe electrodes (60x60x2 mm),9.75,8.19,,15.0,30.27,4.99,1
+Camcioglu2017_PSEP,EC-Fe (GMV controlled),Pulp and paper mill wastewater,6 Fe electrodes (60x60x2 mm),5.25,4.58,,15.0,26.78,1.48,1
+Camcioglu2017_PSEP,EC-Fe (GMV controlled),Pulp and paper mill wastewater,6 Fe electrodes (60x60x2 mm),7.5,6.39,,25.0,29.69,4.46,1
+Camcioglu2017_PSEP,EC-Fe (GMV controlled),Pulp and paper mill wastewater,6 Fe electrodes (60x60x2 mm),3.0,6.39,,25.0,33.39,4.48,1
+Camcioglu2017_PSEP,EC-Fe (GMV controlled),Pulp and paper mill wastewater,6 Fe electrodes (60x60x2 mm),7.5,6.39,,5.0,31.75,1.1,1
+Camcioglu2017_PSEP,EC-Fe (GMV controlled),Pulp and paper mill wastewater,6 Fe electrodes (60x60x2 mm),7.5,6.39,,45.0,32.59,9.88,1
+Camcioglu2017_PSEP,EC-Fe (GMV controlled),Pulp and paper mill wastewater,6 Fe electrodes (60x60x2 mm),7.5,2.78,,25.0,30.68,1.16,1
+Camcioglu2017_PSEP,EC-Fe (GMV controlled),Pulp and paper mill wastewater,6 Fe electrodes (60x60x2 mm),7.5,6.39,,25.0,32.07,5.36,1
+Camcioglu2017_PSEP,EC-Fe (GMV controlled),Pulp and paper mill wastewater,6 Fe electrodes (60x60x2 mm),5.25,4.58,,35.0,27.75,3.13,1
+Camcioglu2017_PSEP,EC-Fe (GMV controlled),Pulp and paper mill wastewater,6 Fe electrodes (60x60x2 mm),5.25,8.19,,15.0,47.29,4.89,1
+Camcioglu2017_PSEP,EC-Fe (GMV controlled),Pulp and paper mill wastewater,6 Fe electrodes (60x60x2 mm),12.0,6.39,,25.0,25.04,4.57,1
+Camcioglu2017_PSEP,EC-Fe (GMV controlled),Pulp and paper mill wastewater,6 Fe electrodes (60x60x2 mm),7.5,6.39,,25.0,33.17,5.67,1
+Camcioglu2017_PSEP,EC-Fe (GMV controlled),Pulp and paper mill wastewater,6 Fe electrodes (60x60x2 mm),5.25,8.19,,35.0,30.99,9.25,1
+Camcioglu2017_PSEP,EC-Fe (GMV controlled),Pulp and paper mill wastewater,6 Fe electrodes (60x60x2 mm),7.5,6.39,,25.0,32.43,5.69,1
+Camcioglu2017_PSEP,EC-Fe (GMV controlled),Pulp and paper mill wastewater,6 Fe electrodes (60x60x2 mm),9.75,4.58,,35.0,35.68,4.13,1
+Camcioglu2017_PSEP,EC-Fe (GMV controlled),Pulp and paper mill wastewater,6 Fe electrodes (60x60x2 mm),9.75,4.58,,15.0,30.99,2.03,1
+Camcioglu2017_PSEP,EC-Fe (GMV controlled),Pulp and paper mill wastewater,6 Fe electrodes (60x60x2 mm),9.75,4.58,,15.0,32.43,1.81,1
+Camcioglu2017_PSEP,EC-Fe (GMV controlled),Pulp and paper mill wastewater,6 Fe electrodes (60x60x2 mm),7.5,6.39,,25.0,36.63,6.94,1
+Camcioglu2017_PSEP,EC-Fe (GMV controlled),Pulp and paper mill wastewater,6 Fe electrodes (60x60x2 mm),9.75,8.19,,35.0,35.72,14.49,1
+Camcioglu2017_PSEP,EC-Fe (GMV controlled),Pulp and paper mill wastewater,6 Fe electrodes (60x60x2 mm),5.25,4.58,,15.0,29.91,1.55,1
+Camcioglu2017_PSEP,EC-Fe (GMV controlled),Pulp and paper mill wastewater,6 Fe electrodes (60x60x2 mm),7.5,10.0,,25.0,34.91,12.15,1
+Camcioglu2017_PSEP,EC-Fe (GMV controlled),Pulp and paper mill wastewater,6 Fe electrodes (60x60x2 mm),7.5,6.39,,25.0,33.51,5.11,1

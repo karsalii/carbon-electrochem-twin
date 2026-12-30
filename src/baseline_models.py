@@ -16,8 +16,20 @@ OUT_DIR = Path("outputs")
 OUT_DIR.mkdir(exist_ok=True)
 
 
-def save_corr_heatmap(df: pd.DataFrame, title: str, out_path: Path) -> None:
-    num_df = df.select_dtypes(include="number")
+def save_corr_heatmap(
+    df: pd.DataFrame,
+    title: str,
+    out_path: Path,
+    drop_cols: list[str] | None = None,
+) -> None:
+    num_df = df.select_dtypes(include="number").copy()
+    if drop_cols:
+        num_df = num_df.drop(columns=[c for c in drop_cols if c in num_df.columns])
+
+    # Tekil / sabit veya cok seyrek sutunlari temizle (beyaz kareleri onler)
+    valid_cols = [c for c in num_df.columns if num_df[c].nunique(dropna=True) >= 2 and num_df[c].notna().sum() >= 5]
+    num_df = num_df[valid_cols]
+
     if num_df.shape[1] < 2:
         return
     corr = num_df.corr(numeric_only=True)
@@ -48,15 +60,17 @@ def evaluate_models(
     cat_cols: list[str],
 ) -> None:
     sub = df.dropna(subset=[target_col]).copy()
-    X = sub[feature_cols]
+    valid_features = [c for c in feature_cols if c in sub.columns]
+    valid_cats = [c for c in cat_cols if c in valid_features]
+    num_cols = [c for c in valid_features if c not in valid_cats]
+
+    X = sub[valid_features]
     y = sub[target_col].to_numpy(dtype=float)
     groups = sub["paper_id"].to_numpy()
 
-    num_cols = [c for c in feature_cols if c not in cat_cols]
-
     pre = ColumnTransformer(
         transformers=[
-            ("num", SimpleImputer(strategy="median"), num_cols),
+            ("num", SimpleImputer(strategy="median", keep_empty_features=True), num_cols),
             (
                 "cat",
                 Pipeline(
@@ -65,7 +79,7 @@ def evaluate_models(
                         ("ohe", OneHotEncoder(handle_unknown="ignore")),
                     ]
                 ),
-                cat_cols,
+                valid_cats,
             ),
         ]
     )
@@ -84,32 +98,48 @@ def evaluate_models(
     }
 
     n_groups = len(np.unique(groups))
-    use_group = n_groups >= 3
-    splitter = GroupKFold(n_splits=min(5, n_groups)) if use_group else KFold(n_splits=5, shuffle=True, random_state=42)
-    split_label = "GroupKFold(paper_id)" if use_group else "KFold"
+    print(f"\n=== {name} | target={target_col} | n={len(sub)} | papers={n_groups} ===")
+    print(f"  features: {valid_features}")
 
-    print(f"\n=== {name} | target={target_col} | n={len(sub)} | cv={split_label} ===")
-    for model_name, reg in models.items():
-        pipe = Pipeline(steps=[("pre", pre), ("model", reg)])
-        preds = np.zeros_like(y, dtype=float)
+    cv_setups = [("KFold(5)", KFold(n_splits=5, shuffle=True, random_state=42), False)]
+    if n_groups >= 3:
+        cv_setups.append((f"GroupKFold({min(5, n_groups)})", GroupKFold(n_splits=min(5, n_groups)), True))
 
-        splits = splitter.split(X, y, groups) if use_group else splitter.split(X, y)
-        for train_idx, val_idx in splits:
-            pipe.fit(X.iloc[train_idx], y[train_idx])
-            preds[val_idx] = pipe.predict(X.iloc[val_idx])
+    for cv_label, splitter, use_group in cv_setups:
+        print(f"  --- CV: {cv_label} ---")
+        for model_name, reg in models.items():
+            pipe = Pipeline(steps=[("pre", pre), ("model", reg)])
+            preds = np.zeros_like(y, dtype=float)
 
-        r2 = r2_score(y, preds)
-        mae = mean_absolute_error(y, preds)
-        print(f"  {model_name:13s} -> R2: {r2:+.3f} | MAE: {mae:.3f}")
+            splits = splitter.split(X, y, groups) if use_group else splitter.split(X, y)
+            for train_idx, val_idx in splits:
+                pipe.fit(X.iloc[train_idx], y[train_idx])
+                preds[val_idx] = pipe.predict(X.iloc[val_idx])
+
+            r2 = r2_score(y, preds)
+            mae = mean_absolute_error(y, preds)
+            print(f"    {model_name:13s} -> R2: {r2:+.3f} | MAE: {mae:.3f}")
 
 
 def main() -> None:
     water = pd.read_csv(DATA_DIR / "data_water_treatment.csv")
     carbon = pd.read_csv(DATA_DIR / "data_carbon_energy.csv")
 
-    save_corr_heatmap(water, "Water Treatment Numeric Correlation", OUT_DIR / "corr_water.png")
-    save_corr_heatmap(carbon, "Carbon & Energy Numeric Correlation", OUT_DIR / "corr_carbon.png")
+    # Temiz korelasyon isi haritalari (seyrek/tekil sutunlar haric)
+    save_corr_heatmap(
+        water,
+        "Water Treatment Numeric Correlation (Filtered)",
+        OUT_DIR / "corr_water.png",
+        drop_cols=["reuse_cycle", "is_catalytic", "is_replicate", "exact_dup_flag"],
+    )
+    save_corr_heatmap(
+        carbon,
+        "Carbon & Energy Numeric Correlation (Filtered)",
+        OUT_DIR / "corr_carbon.png",
+        drop_cols=["power_density_W_kg"],
+    )
 
+    # Filtrelenmis modeller
     evaluate_models(
         name="Water Treatment",
         df=water,
@@ -117,24 +147,17 @@ def main() -> None:
         feature_cols=[
             "process_family",
             "control_mode",
+            "process_type",
             "pollutant",
-            "catalyst_electrode",
-            "is_catalytic",
             "ph",
             "current_density_mA_cm2",
-            "catalyst_dose_g_L",
-            "dose_status",
             "time_min",
-            "metric_type",
-            "reuse_cycle",
         ],
         cat_cols=[
             "process_family",
             "control_mode",
+            "process_type",
             "pollutant",
-            "catalyst_electrode",
-            "dose_status",
-            "metric_type",
         ],
     )
 
@@ -145,7 +168,6 @@ def main() -> None:
         feature_cols=[
             "precursor",
             "activation_temp_C",
-            "ash_content_pct",
             "surface_area_m2_g",
             "current_density_A_g",
             "esr_ohm",
